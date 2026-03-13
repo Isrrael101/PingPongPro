@@ -1,0 +1,51 @@
+# Unreal Engine 5 .gitignore
+
+# Compiled binaries and intermediates
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+
+# Build artifacts
+*.exe
+*.dll
+*.lib
+*.pdb
+*.exp
+*.obj
+
+# Build scripts (auto-generated)
+BUILD.ps1
+BUILD_DIRECT.bat
+BUILD_NOW.bat
+COMPILE.bat
+COMPILE_AND_CHECK.bat
+COMPILE_WITH_LOG.bat
+QUICK_START.bat
+RECOMPILE_AND_VERIFY.bat
+RUN.bat
+SETUP.bat
+SIMPLE_BUILD.bat
+START_HERE.bat
+VALIDATE_PROJECT.bat
+
+# Logs
+*.log
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.vcxproj*
+
+# JetBrains Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Thumbs
+Thumbs.db

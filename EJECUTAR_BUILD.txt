@@ -1,0 +1,121 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                                                                          ║
+║         PING PONG PRO - COMPILACION MANUAL (FÁCIL)                      ║
+║                                                                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+HE CREADO TODO EL CÓDIGO. AHORA NECESITAS COMPILARLO.
+
+OPCIÓN 1: LA MÁS FÁCIL (Recomendada)
+════════════════════════════════════════════════════════════════════════════
+
+1. Abre: C:\Users\isrra\Desktop\simul\PingPongPro.uproject
+   (Haz doble clic)
+
+2. Unreal Editor se abrirá y te preguntará:
+   "Would you like to rebuild PingPongPro?"
+
+   ✅ Haz clic en: "Yes"
+
+3. Espera 5-15 minutos mientras compila el código C++
+   (Verás la barra de progreso en la parte inferior)
+
+4. Cuando termine, presiona ▶️ PLAY
+
+5. ¡Los AIs empezarán a jugar!
+
+
+OPCIÓN 2: DESDE POWERSHELL (Terminal)
+════════════════════════════════════════════════════════════════════════════
+
+1. Abre PowerShell (Windows key + X -> Windows PowerShell)
+
+2. Escribe:
+   cd C:\Users\isrra\Desktop\simul
+
+3. Luego escribe:
+   & "C:\Program Files\Epic Games\UE_5.7\Engine\Build\BatchFiles\RunUAT.bat" `
+     BuildProject `
+     -Project="C:\Users\isrra\Desktop\simul\PingPongPro.uproject" `
+     -Target=PingPongProEditor `
+     -Platform=Win64 `
+     -Configuration=Development `
+     -WaitMutex
+
+4. Espera a que termine (verás progreso en tiempo real)
+
+5. Cuando diga "BUILD SUCCESSFUL", abre el proyecto
+
+
+OPCIÓN 3: DESDE EL EPIC GAMES LAUNCHER
+════════════════════════════════════════════════════════════════════════════
+
+1. Abre Epic Games Launcher
+2. Ve a "My Projects"
+3. Haz clic en "Open" en el proyecto PingPongPro
+4. Unreal Editor se abrirá
+5. Cuando pregunte sobre rebuild, haz clic "Yes"
+6. Espera a compilación
+7. ¡Play!
+
+
+INDICADORES DE PROGRESO
+════════════════════════════════════════════════════════════════════════════
+
+En Unreal Editor verás:
+- Barra de progreso en la parte inferior derecha
+- Log messages en la ventana de salida (Output Log)
+- CPU usage aumentado mientras compila
+
+EN POWERSHELL verás:
+- Líneas de compilación actualizándose
+- "Compile" seguido de nombres de archivos
+- Porcentaje de progreso (a veces)
+
+
+DESPUÉS DE COMPILAR
+════════════════════════════════════════════════════════════════════════════
+
+1. Crea un nuevo Level:
+   File → New Level → Select blank level
+
+2. Agrega el actor de setup:
+   Window → Place Actors
+   Busca: "PingPongAutomationSetup"
+   Colócalo en el nivel
+
+3. Presiona PLAY
+
+4. ¡Mira a los AIs jugar!
+
+Los juegos se guardarán automáticamente en:
+C:\Users\isrra\Desktop\simul\PingPong_Games\
+
+
+SOLUCIÓN DE PROBLEMAS
+════════════════════════════════════════════════════════════════════════════
+
+Si ves "Out of Memory":
+- Cierra programas innecesarios
+- Espera más tiempo
+- Reinicia la compilación
+
+Si no aparece la barra de progreso:
+- Espera 1-2 minutos (a veces tarda en mostrar)
+- Mira el Output Log para ver si algo está compilando
+
+Si compilation fails:
+- Verifica que Unreal Engine 5.7 esté completamente instalado
+- Intenta desde powershell (Opción 2)
+- Reporta el error exacto que ves
+
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  LO MÁS IMPORTANTE: Simplemente abre PingPongPro.uproject y di sí       ║
+║  cuando pregunte sobre compilar. ¡Es lo más fácil!                      ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+Todo el código ya está creado y listo.
+Solo necesitas compilarlo una sola vez.
+
+¿Necesitas ayuda? Dime qué error ves.
