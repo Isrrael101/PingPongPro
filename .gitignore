@@ -49,3 +49,9 @@ VALIDATE_PROJECT.bat
 
 # Thumbs
 Thumbs.db
+
+# Obsidian
+.obsidian/
+
+# Claude internal
+.claude/
